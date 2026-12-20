@@ -1,4 +1,4 @@
-# Multi-Attention GAN for Ultrasound Image Enhancement
+# Domain Multi Attention GAN for Ultrasound Image Enhancement
 
 Baseline paired image-to-image enhancement project. The notebook implementation has been organized as the small `ultrasound_gan` Python package; the baseline architecture, preprocessing, augmentations, losses, and training loop are retained.
 
