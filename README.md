@@ -1,4 +1,4 @@
-# Domain Multi Attention GAN for Ultrasound Image Enhancement
+# Domain Multi Attention GAN for Ultrasound Image 
 
 Baseline paired image-to-image enhancement project. The baseline architecture, preprocessing, augmentations, losses, and training loop live in `src/`.
 
