@@ -5,7 +5,7 @@ from pytorch_msssim import ms_ssim
 from torchmetrics.image import PeakSignalNoiseRatio, MultiScaleStructuralSimilarityIndexMeasure
 from torch.utils.data import DataLoader
 from .data import PairedDataset, input_transform, target_transform
-from .models import build_generator, PatchDiscriminator
+from .model import build_generator, PatchDiscriminator
 from .losses import l1_loss, fm_loss, rp_gan_loss_D, rp_gan_loss_G, gradient_penalty, lpips_loss
 
 if torch.cuda.is_available():

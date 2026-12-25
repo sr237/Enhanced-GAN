@@ -9,6 +9,9 @@ env/
 Thumbs.db
 train_dataset/
 test_dataset/
+data/
+models/
+outputs/
 *.pth
 *.pt
 *.ckpt

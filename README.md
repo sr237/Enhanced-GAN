@@ -1,6 +1,6 @@
 # Multi-Attention GAN for Ultrasound Image Enhancement
 
-Baseline paired image-to-image enhancement project. The notebook implementation has been organized as the small `ultrasound_gan` Python package; the baseline architecture, preprocessing, augmentations, losses, and training loop are retained.
+Baseline paired image-to-image enhancement project. The baseline architecture, preprocessing, augmentations, losses, and training loop live in `src/`.
 
 ## Model at a glance
 
@@ -57,7 +57,7 @@ Matching filenames are expected in both folders.
 From the repository root, run:
 
 ```bash
-python -m ultrasound_gan.train
+python -m scripts.train
 ```
 
 The baseline training settings and dataset paths are retained from the notebook. The best checkpoint is saved as `best_model_rerun.pth` in the working directory.
@@ -67,7 +67,7 @@ The baseline training settings and dataset paths are retained from the notebook.
 Use a checkpoint produced by training and a single low quality image:
 
 ```bash
-python -m ultrasound_gan.inference best_model_rerun.pth low.png enhanced.png
+python -m scripts.predict best_model_rerun.pth low.png enhanced.png
 ```
 
 The output is a grayscale PNG at the model's 256 x 256 output size.
@@ -75,14 +75,14 @@ The output is a grayscale PNG at the model's 256 x 256 output size.
 ## Repository layout
 
 ```text
-ultrasound_gan/
+src/
 |-- data.py       # paired dataset and image transforms
 |-- losses.py     # baseline loss functions
-|-- models.py     # U-Net++ generator and PatchGAN discriminator
-|-- train.py      # baseline training procedure
-`-- inference.py  # checkpoint loading and reconstruction
-notebooks/       # original exploratory notebooks
-results/         # qualitative result image
+|-- model.py      # U-Net++ generator and PatchGAN discriminator
+|-- predict.py    # checkpoint loading and reconstruction
+`-- train.py      # baseline training procedure
+scripts/          # command line entry points
+results/          # qualitative result image
 ```
 
 ## Results and limitations

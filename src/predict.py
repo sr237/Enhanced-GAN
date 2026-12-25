@@ -3,7 +3,7 @@ import argparse
 import torch
 from PIL import Image
 from .data import input_transform
-from .models import build_generator
+from .model import build_generator
 
 @torch.no_grad()
 def reconstruct(model, image_path, device):
